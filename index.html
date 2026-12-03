@@ -82,11 +82,11 @@
 
     <section class="models-section container" id="models" aria-labelledby="models-title">
       <div class="section-heading">
-        <div><p class="section-index">02 / THE MODELS</p><h2 id="models-title">Two approaches.<br>One sense of timing.</h2></div>
-        <p>Start with the original end-to-end model, or explore a modular controller that decides when to invoke an answer model.</p>
+        <div><p class="section-index">02 / THE MODELS</p><h2 id="models-title">Three approaches.<br>One sense of timing.</h2></div>
+        <p>Explore end-to-end response timing, modular answer generation, and on-demand sensing.</p>
       </div>
 
-      <div class="model-grid">
+      <div class="model-grid" id="model-track" role="region" aria-label="Model cards" aria-roledescription="carousel" tabindex="0">
         <article class="model-card original">
           <div class="card-topline"><span class="model-number">01</span><span class="model-type">Original model</span></div>
           <div class="card-title"><p>BLIP-Live</p><h3>Intelligence with a sense of <em>timing.</em></h3></div>
@@ -108,6 +108,22 @@
           </div>
           <a class="card-link" href="/blip-live-jev/"><span>Explore BLIP-Live-Jev</span><span aria-hidden="true">↗</span></a>
         </article>
+
+        <article class="model-card mod">
+          <div class="card-topline"><span class="model-number">03</span><span class="model-type">On-demand sensing</span></div>
+          <div class="card-title"><p>BLIP-Live-MoD</p><h3>Select <em>what</em> to observe.</h3></div>
+          <p class="card-description">Learns to observe modalities on demand for proactive video assistance, deciding which sensor inputs to observe next and when to respond.</p>
+          <div class="card-metrics" aria-label="BLIP-Live-MoD highlights">
+            <div><strong>52%</strong><span>Less power than always-on sensing</span></div>
+            <div><strong>Up to 48%</strong><span>Improvement over RGB-only models</span></div>
+          </div>
+          <a class="card-link" href="/blip-live-mod/"><span>Explore BLIP-Live-MoD</span><span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="model-controls" hidden>
+        <button type="button" aria-label="Previous model" aria-controls="model-track">←</button>
+        <span class="model-position" role="status"></span>
+        <button type="button" aria-label="Next model" aria-controls="model-track">→</button>
       </div>
       <p class="metric-note">Reported research results under each project’s evaluation setup. Open a model page for methods, benchmarks, and complete context.</p>
     </section>
@@ -116,21 +132,22 @@
       <div class="container">
         <div class="section-heading light">
           <div><p class="section-index">03 / FIND YOUR MODEL</p><h2 id="compare-title">Built for the same stream.<br>Designed differently.</h2></div>
-          <p>Both models pursue timely, selective assistance. Their architectures make different tradeoffs around integration and modularity.</p>
+          <p>All three models learn when to respond. They differ in how they gather evidence and generate answers.</p>
         </div>
         <div class="comparison-wrap" tabindex="0" aria-label="Scrollable model comparison">
           <table>
-            <thead><tr><th scope="col">Research dimension</th><th scope="col">BLIP-Live</th><th scope="col">BLIP-Live-Jev</th></tr></thead>
+            <thead><tr><th scope="col">Research dimension</th><th scope="col">BLIP-Live</th><th scope="col">BLIP-Live-Jev</th><th scope="col">BLIP-Live-MoD</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Core idea</th><td>Learn proactive response behavior within the streaming model.</td><td>Separate response timing from answer generation.</td></tr>
-              <tr><th scope="row">Answer generation</th><td>Integrated into the trained BLIP-Live system.</td><td>Delegated to a frozen, interchangeable backend.</td></tr>
-              <tr><th scope="row">Explore it for</th><td>End-to-end proactive video modeling, data, and evaluation.</td><td>Modular routing, backend efficiency, and learned invocation.</td></tr>
+              <tr><th scope="row">Core idea</th><td>Learn proactive response behavior within the streaming model.</td><td>Separate response timing from answer generation.</td><td>Select which modalities to observe next.</td></tr>
+              <tr><th scope="row">Answer generation</th><td>Integrated into the trained BLIP-Live system.</td><td>Delegated to a frozen, interchangeable backend.</td><td>Generated from the query and the accumulated sensor observations.</td></tr>
+              <tr><th scope="row">Explore it for</th><td>End-to-end proactive video modeling, data, and evaluation.</td><td>Modular routing, backend efficiency, and learned invocation.</td><td>Wearable assistance, gaze and reach alerts, and sensing efficiency.</td></tr>
             </tbody>
           </table>
         </div>
         <div class="compare-actions">
           <a href="/blip-live/">Open BLIP-Live <span aria-hidden="true">↗</span></a>
           <a href="/blip-live-jev/">Open BLIP-Live-Jev <span aria-hidden="true">↗</span></a>
+          <a href="/blip-live-mod/">Open BLIP-Live-MoD <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -142,6 +159,7 @@
       <div class="hero-actions centered">
         <a class="button primary" href="/blip-live/">Explore the original model</a>
         <a class="button text-button" href="/blip-live-jev/">Explore Jev <span aria-hidden="true">↗</span></a>
+        <a class="button text-button" href="/blip-live-mod/">Explore MoD <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
@@ -152,7 +170,7 @@
         <img src="assets/salesforce.svg" width="50" height="35" alt="Salesforce">
         <span><strong>BLIP-Live</strong><small>Salesforce AI Research</small></span>
       </a>
-      <nav aria-label="Model pages"><a href="/blip-live/">BLIP-Live</a><a href="/blip-live-jev/">BLIP-Live-Jev</a></nav>
+      <nav aria-label="Model pages"><a href="/blip-live/">BLIP-Live</a><a href="/blip-live-jev/">BLIP-Live-Jev</a><a href="/blip-live-mod/">BLIP-Live-MoD</a></nav>
       <p>© 2026 Salesforce, Inc.</p>
     </div>
   </footer>
