@@ -175,12 +175,13 @@ h2 { margin: 0; color: var(--navy); font-size: clamp(42px, 5vw, 68px); line-heig
 .section-heading.light h2 { color: var(--white); }
 .section-heading.light > p { color: #aabed1; }
 .comparison-wrap { overflow-x: auto; border: 1px solid rgba(255,255,255,.15); border-radius: 20px; }
-table { width: 100%; min-width: 760px; border-collapse: collapse; text-align: left; }
+table { width: 100%; min-width: 760px; table-layout: fixed; border-collapse: collapse; text-align: left; }
 th, td { padding: 25px 28px; border-bottom: 1px solid rgba(255,255,255,.12); vertical-align: top; }
 thead th { color: #7fd8f9; font-size: 11px; letter-spacing: .11em; text-transform: uppercase; }
 thead th:first-child { width: 25%; color: #8398ad; }
+thead th:not(:first-child) { width: 25%; }
 tbody th { color: #c4d6e6; font-size: 13px; }
-tbody td { width: 37.5%; color: #eef6fc; font-size: 14px; line-height: 1.55; }
+tbody td { color: #eef6fc; font-size: 14px; line-height: 1.55; }
 tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .compare-actions { display: flex; justify-content: flex-end; gap: 34px; margin-top: 26px; }
 .compare-actions a { color: #9ddff8; font-size: 13px; font-weight: 800; text-decoration: none; }
