@@ -49,6 +49,12 @@ img { display: block; max-width: 100%; }
 .site-nav .nav-project { padding: 11px 16px; color: var(--navy); background: var(--blue-pale); border-radius: 999px; }
 .menu-button { display: none; font: inherit; }
 
+@media (min-width: 901px) and (max-width: 1100px) {
+  .site-nav { gap: 10px; }
+  .site-nav a { font-size: 12px; }
+  .site-nav .nav-project { padding: 10px 11px; }
+}
+
 .hero {
   min-height: 710px;
   display: grid;
